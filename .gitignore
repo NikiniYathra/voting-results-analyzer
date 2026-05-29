@@ -1,0 +1,18 @@
+# Build outputs
+build/
+bin/
+obj/
+*.exe
+*.o
+*.out
+
+# IDE files
+*.layout
+*.depend
+*.cbp
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
